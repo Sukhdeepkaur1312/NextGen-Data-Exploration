@@ -1,15 +1,25 @@
-# NextGen-Data- Exploration
+# NextGen Data Exploration
 
-Daily training log and portfolio for Next-Gen Data Exploration with ML and Generative AI.
+Daily training log and portfolio documenting the learning and practical implementation of Data Exploration, Machine Learning, and Generative AI.
 
 ---
 
 ## Portfolio Navigation
 
-To explore the course structure, objectives, or daily technical logs, use the direct documentation links below:
+Explore the course overview, learning objectives, and daily training activities through the documentation below:
 
-* **Course Overview & Objective Framework:** [Introduction and Learning Roadmap](./INTRODUCTION.md)
-* **Phase 1 Laboratory Journals:** [Week 1 Daily Training Notes](./WEEK_01.md)
-* **Phase 2 Data Engineering & Preprocessing:** [Week 2 Daily Training Notes](./WEEK_02.md)
-* **Phase 3 Machine Learning Essentials:** [Week 3 Daily Training Notes](./WEEK_03.md)
-* **Phase 4 Machine Learning and EDA Integration:** [Week 4 Daily Training Notes](./WEEK_04.md)
+- **Course Overview & Learning Objectives:** [Introduction and Learning Roadmap](https://github.com/Sukhdeepkaur1312/NextGen-Data-Exploration/blob/main/INTRODUCTION.md)
+- **Daily Training Logs:** [View Daily Training Notes](https://github.com/Sukhdeepkaur1312/NextGen-Data-Exploration/tree/main/Daily_Logs)
+
+---
+
+## Training Phases
+
+1. **Phase 1:** Laboratory Fundamentals
+2. **Phase 2:** Data Engineering and Preprocessing
+3. **Phase 3:** Machine Learning Essentials
+4. **Phase 4:** Machine Learning and Exploratory Data Analysis Integration
+
+---
+
+This repository serves as a structured record of training activities, practical exercises, and technical learning outcomes.
